@@ -166,7 +166,8 @@ header.nav { position: sticky; top: 0; z-index: 50; background: rgba(12,15,20,.8
 .nav-links a { color: var(--muted); white-space: nowrap; transition: color .15s; }
 .nav-links a:hover { color: var(--text); }
 .nav-actions { display: flex; align-items: center; gap: 12px; }
-@media (max-width: 860px) { .nav-links { display: none; } }
+@media (max-width: 1240px) { .nav-links { gap: 18px; font-size: 14px; } }
+@media (max-width: 1160px) { .nav-links { display: none; } }
 @media (max-width: 520px) { .nav-actions .btn { display: none; } }
 .lang { position: relative; }
 .lang-btn { height: 40px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line-2); background: transparent; display: flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: 13px; font-weight: 600; cursor: pointer; }
