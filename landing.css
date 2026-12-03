@@ -403,3 +403,14 @@ footer { border-top: 1px solid var(--line); background: var(--bg-3); }
 @media (prefers-reduced-motion: reduce) { .stores::before { animation: none; } }
 @media (max-width: 520px) { .stores { display: flex; } .store-btn { flex-basis: 100%; } }
 @media (max-width: 860px) { .nav-appstore { display: none; } }
+
+/* Development history (generated from the app's What's new notes) */
+.changelog .cl-list { list-style: none; max-width: 820px; margin: 0 0 0 6px; padding: 0 0 0 22px; border-left: 2px solid var(--line, rgba(127,127,127,.25)); display: flex; flex-direction: column; gap: 22px; }
+.changelog .cl-list > li { position: relative; }
+.changelog .cl-list > li::before { content: ""; position: absolute; left: -29px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: #d40000; box-shadow: 0 0 0 4px var(--bg, #0b0d12); }
+.changelog .cl-head { display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.changelog .cl-head b { font-weight: 700; font-variant-numeric: tabular-nums; }
+.changelog .cl-head time { color: var(--muted-2); font-size: 14px; }
+.changelog .cl-list ul { margin: 6px 0 0; padding-left: 18px; color: var(--muted-2); font-size: 15px; display: flex; flex-direction: column; gap: 4px; }
+.changelog .cl-origin::before { background: var(--muted-2); }
+.changelog .cl-foot { margin-top: 28px; }
