@@ -159,6 +159,10 @@
           <td><code>displays_enabled</code></td>
           <td data-i18n="t_bool4">ano/ne</td>
           <td data-i18n="k_disp">Zobrazí v hlavičce tlačítko <strong>Displeje</strong>: signage displeje spravované modulem ZbxView MDM pro Zabbix s povely restart aplikace, restart zařízení, zapnout a uspat (podle toho, co uživateli dovolí skripty v Zabbixu). Má přednost před nastavením z QR kódu.</td>
+        <tr>
+          <td><code>tile_servers</code>, <code>tile_dashboards</code>, <code>tile_latest</code>, <code>tile_events</code>, <code>tile_maintenance</code>, <code>tile_oncall</code>, <code>tile_apm</code>, <code>tile_tmobile</code>, <code>tile_displays</code></td>
+          <td data-i18n="t_tile">true / false / prázdné</td>
+          <td data-i18n="k_tiles">Dlaždice nahoře v Přehledu na spravovaném serveru: <code>true</code> ji zobrazí, <code>false</code> skryje a volba je pro uživatele zamčená (pořadí si mění dál). Prázdné = rozhoduje uživatel (podržením dlaždice). Dlaždici, kterou server neumí, aplikace nikdy neukáže. Od verze 0.71.</td>
         </tr>
       </tbody>
     </table>
@@ -698,6 +702,18 @@ startActivity(i);</code></pre>
       "cap8": "<strong>Екрани без MDM</strong> — ті самі ключі як параметри запуску (розділ 5).",
       "k_kdash": "ID дашборда, який цей екран показує на весь екран. Дайте кожному пристрою інший, і кожен дисплей показуватиме свою дошку; значення переважає вибір на пристрої й використовує сервер із цієї політики.",
       "k_kname": "Підпис для цього дашборда. Лише косметика — що показується, визначає ID вище.",
+      "t_tile": "true / false / empty",
+      "k_tiles": "Overview tiles at the top on the managed server: <code>true</code> shows it, <code>false</code> hides it, and the choice is locked for the user (the order stays theirs). Empty = the user decides (by holding a tile). A tile the server cannot serve is never shown. From 0.71.",
+      "t_tile": "true / false / leer",
+      "k_tiles": "Kacheln oben in der Übersicht auf dem verwalteten Server: <code>true</code> zeigt sie, <code>false</code> blendet sie aus, die Wahl ist für den Benutzer gesperrt (die Reihenfolge bleibt seine). Leer = der Benutzer entscheidet (Kachel gedrückt halten). Eine Kachel, die der Server nicht bedienen kann, wird nie gezeigt. Ab 0.71.",
+      "t_tile": "true / false / vacío",
+      "k_tiles": "Mosaicos de arriba del Resumen en el servidor gestionado: <code>true</code> lo muestra, <code>false</code> lo oculta y la elección queda bloqueada para el usuario (el orden sigue siendo suyo). Vacío = decide el usuario (manteniendo pulsado un mosaico). Un mosaico que el servidor no admite nunca se muestra. Desde 0.71.",
+      "t_tile": "true / false / vide",
+      "k_tiles": "Tuiles du haut de la vue d’ensemble sur le serveur géré : <code>true</code> l’affiche, <code>false</code> la masque, et le choix est verrouillé pour l’utilisateur (l’ordre reste le sien). Vide = l’utilisateur décide (en maintenant une tuile). Une tuile que le serveur ne prend pas en charge n’est jamais affichée. Depuis 0.71.",
+      "t_tile": "true / false / tukšs",
+      "k_tiles": "Pārskata augšējās flīzes pārvaldītajā serverī: <code>true</code> to rāda, <code>false</code> paslēpj, un izvēle lietotājam ir bloķēta (secību viņš maina joprojām). Tukšs = izlemj lietotājs (turot flīzi). Flīzi, ko serveris neatbalsta, nekad nerāda. No 0.71.",
+      "t_tile": "true / false / порожньо",
+      "k_tiles": "Плитки вгорі Огляду на керованому сервері: <code>true</code> показує, <code>false</code> приховує, і вибір заблоковано для користувача (порядок він змінює далі). Порожньо = вирішує користувач (утриманням плитки). Плитку, яку сервер не підтримує, застосунок ніколи не показує. З версії 0.71.",
       "k_disp": "Показує в заголовку кнопку <strong>Дисплеї</strong>: signage-дисплеї, якими керує модуль ZbxView MDM для Zabbix, з перезапуском застосунку, перезавантаженням пристрою, увімкненням і режимом очікування (наскільки скрипти Zabbix дозволяють користувачеві). Має перевагу над налаштуванням із QR-коду."
     };
     var SK = {
@@ -780,6 +796,8 @@ startActivity(i);</code></pre>
       "cap8": "<strong>Obrazovky bez MDM</strong> — rovnaké kľúče ako spúšťacie parametre (časť 5).",
       "k_kdash": "ID dashboardu, ktorý táto obrazovka zobrazuje na celú obrazovku. Dajte každému zariadeniu iné a každý displej ukáže vlastnú tabuľu; prepíše to, čo bolo zvolené v zariadení, a použije server z tejto politiky.",
       "k_kname": "Popis zobrazený pre tento dashboard. Len kozmetický — o tom, čo sa zobrazí, rozhoduje ID vyššie.",
+      "t_tile": "true / false / prázdne",
+      "k_tiles": "Dlaždice hore v Prehľade na spravovanom serveri: <code>true</code> ju zobrazí, <code>false</code> skryje a voľba je pre používateľa zamknutá (poradie si mení ďalej). Prázdne = rozhoduje používateľ (podržaním dlaždice). Dlaždicu, ktorú server nevie, aplikácia nikdy neukáže. Od verzie 0.71.",
       "k_disp": "Zobrazí v hlavičke kľúč <strong>Obrazovky</strong>: signage obrazovky spravované modulom ZbxView MDM pre Zabbix, s reštartom aplikácie, reštartom zariadenia, zapnutím a pohotovostným režimom (podľa toho, čo Zabbix skripty používateľovi povoľujú). Má prednosť pred nastavením z QR kódu."
     };
     var TR = {
@@ -862,6 +880,8 @@ startActivity(i);</code></pre>
       "cap8": "<strong>MDM'siz ekranlar</strong> — aynı anahtarlar başlatma parametreleri olarak (bölüm 5).",
       "k_kdash": "Bu ekranın tam ekran gösterdiği panonun kimliği. Her cihaza farklı bir tane verin, her ekran kendi panosunu gösterir; cihazda seçilmiş olanı geçersiz kılar ve bu politikadaki sunucuyu kullanır.",
       "k_kname": "O pano için gösterilen etiket. Yalnızca görünüm içindir — neyin gösterileceğine yukarıdaki kimlik karar verir.",
+      "t_tile": "true / false / boş",
+      "k_tiles": "Yönetilen sunucuda Genel bakış'ın üstündeki kutucuklar: <code>true</code> gösterir, <code>false</code> gizler ve seçim kullanıcı için kilitlenir (sıralamayı yine kendisi değiştirir). Boş = kullanıcı karar verir (kutucuğu basılı tutarak). Sunucunun desteklemediği kutucuk hiç gösterilmez. 0.71'den itibaren.",
       "k_disp": "Başlıkta <strong>Ekranlar</strong> anahtarını gösterir: Zabbix için ZbxView MDM modülünün yönettiği bilgi ekranları; uygulamayı yeniden başlatma, cihazı yeniden başlatma, açma ve bekleme ile (Zabbix betiklerinin kullanıcıya izin verdiği ölçüde). QR kodundaki ayardan önceliklidir."
     };
     var ZH = {
@@ -944,6 +964,8 @@ startActivity(i);</code></pre>
       "cap8": "<strong>无 MDM 的屏幕</strong> — 相同的配置键作为启动参数（第 5 节）。",
       "k_kdash": "此屏幕全屏显示的仪表板 ID。为每台设备设置不同的 ID，每块显示屏就会显示各自的看板；它会覆盖设备上选择的仪表板，并使用本策略中的服务器。",
       "k_kname": "该仪表板显示的标签。仅用于外观 — 实际显示内容由上面的 ID 决定。",
+      "t_tile": "true / false / 空",
+      "k_tiles": "托管服务器上概览顶部的磁贴：<code>true</code> 显示，<code>false</code> 隐藏，且该选择对用户锁定（顺序仍由用户调整）。留空 = 由用户决定（长按磁贴）。服务器不支持的磁贴永远不会显示。自 0.71 起。",
       "k_disp": "在标题栏中显示 <strong>显示屏</strong> 键：由 Zabbix 的 ZbxView MDM 模块管理的标牌显示屏，支持重启应用、重启设备、开启和待机（以 Zabbix 脚本允许用户的操作为准）。优先于二维码中的设置。"
     };
     var KO = {
@@ -1026,6 +1048,8 @@ startActivity(i);</code></pre>
       "cap8": "<strong>MDM 없는 화면</strong> — 같은 키를 실행 매개변수로(5항).",
       "k_kdash": "이 화면이 전체 화면으로 표시할 대시보드 ID. 기기마다 다르게 지정하면 디스플레이마다 고유한 보드를 표시합니다. 기기에서 선택한 것을 덮어쓰며 이 정책의 서버를 사용합니다.",
       "k_kname": "해당 대시보드에 표시되는 레이블. 표시용일 뿐이며, 무엇을 표시할지는 위의 ID가 결정합니다.",
+      "t_tile": "true / false / 비움",
+      "k_tiles": "관리 서버의 개요 상단 타일: <code>true</code>는 표시, <code>false</code>는 숨기며 사용자는 이 선택을 바꿀 수 없습니다(순서는 계속 변경 가능). 비움 = 사용자가 결정(타일 길게 누르기). 서버가 지원하지 않는 타일은 표시되지 않습니다. 0.71부터.",
       "k_disp": "헤더에 <strong>디스플레이</strong> 키를 표시합니다: Zabbix용 ZbxView MDM 모듈이 관리하는 사이니지 디스플레이로, 앱 재시작, 기기 재부팅, 켜기, 대기 기능을 제공합니다(Zabbix 스크립트가 사용자에게 허용하는 범위에서). QR 코드의 설정보다 우선합니다."
     };
     var DICTS = { en: EN, de: DE, es: ES, fr: FR, lv: LV, uk: UK, sk: SK, tr: TR, zh: ZH, ko: KO };
