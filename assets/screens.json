@@ -67,6 +67,10 @@
     {
       "full": "assets/scr_mobile_15_EnOvTiles.jpg",
       "thumb": "assets/thumbs/scr_mobile_15_EnOvTiles.jpg"
+    },
+    {
+      "full": "assets/scr_mobile_16_EnLaOnCall.jpg",
+      "thumb": "assets/thumbs/scr_mobile_16_EnLaOnCall.jpg"
     }
   ],
   "tv": [
@@ -131,6 +135,22 @@
       "thumb": "assets/thumbs/scr_watch_08_EnAppleDetail.jpg",
       "label": "Apple Watch",
       "shape": "rect"
+    },
+    {
+      "full": "assets/scr_watch_09_EnAppleLiveMaint.jpg",
+      "thumb": "assets/thumbs/scr_watch_09_EnAppleLiveMaint.jpg"
+    },
+    {
+      "full": "assets/scr_watch_10_EnAppleLiveProblem.jpg",
+      "thumb": "assets/thumbs/scr_watch_10_EnAppleLiveProblem.jpg"
+    },
+    {
+      "full": "assets/scr_watch_11_EnWearLiveFace.jpg",
+      "thumb": "assets/thumbs/scr_watch_11_EnWearLiveFace.jpg"
+    },
+    {
+      "full": "assets/scr_watch_12_EnWearLive.jpg",
+      "thumb": "assets/thumbs/scr_watch_12_EnWearLive.jpg"
     }
   ]
 }
