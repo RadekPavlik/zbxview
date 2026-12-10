@@ -415,3 +415,12 @@ footer { border-top: 1px solid var(--line); background: var(--bg-3); }
 .changelog .cl-list ul { margin: 6px 0 0; padding-left: 18px; color: var(--muted-2); font-size: 15px; display: flex; flex-direction: column; gap: 4px; }
 .changelog .cl-origin::before { background: var(--muted-2); }
 .changelog .cl-foot { margin-top: 28px; }
+
+/* Desktop mode showcase (06): window screenshots behind tabs */
+.desk { width: 100%; display: flex; flex-direction: column; gap: 14px; }
+.desk-tabs { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; }
+.desk-tabs button { border: 1px solid #2a3441; background: transparent; color: inherit; padding: 6px 14px; border-radius: 999px; font: inherit; font-size: 14px; cursor: pointer; opacity: .75; }
+.desk-tabs button.on { background: var(--red); border-color: var(--red); color: #fff; opacity: 1; }
+.desk-screen { width: 100%; aspect-ratio: 1620 / 940; border-radius: 12px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.6); background: #F4F6F8; }
+.desk-screen img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.car-desktop .slide { border-radius: 12px; } .car-desktop .slide img { border-radius: 8px; }

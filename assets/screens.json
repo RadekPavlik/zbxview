@@ -87,6 +87,20 @@
       "thumb": "assets/thumbs/scr_tv_03_KioskServerHealth.jpg"
     }
   ],
+  "desktop": [
+    {
+      "full": "assets/scr_desk_picker.jpg",
+      "thumb": "assets/thumbs/scr_desk_picker.jpg"
+    },
+    {
+      "full": "assets/scr_desk_dash.jpg",
+      "thumb": "assets/thumbs/scr_desk_dash.jpg"
+    },
+    {
+      "full": "assets/scr_desk_problems.jpg",
+      "thumb": "assets/thumbs/scr_desk_problems.jpg"
+    }
+  ],
   "watch": [
     {
       "full": "assets/scr_watch_01_EnWearOverview.jpg",

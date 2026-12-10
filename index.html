@@ -246,6 +246,30 @@
           <p class="sc-cap"><svg class="ic"><use href="#i-lock"/></svg><span data-i18n="sc5_cap"><b>Zero Trust</b> · Zabbix není vidět z internetu, aplikace ano</span></p>
         </div>
       </div>
+
+      <div class="two-col sc-row sc-flip" id="desktop">
+        <div class="sc-text">
+          <span class="kicker" data-i18n="sc6_tag">06 · Desktop</span>
+          <h2 data-i18n="sc6_h">Celý Zabbix v okně aplikace. Bez VPN.</h2>
+          <p data-i18n="sc6_p">Na Samsung DeX, Motorola Ready For nebo Macu začne aplikace výběrem serveru. Otevřeš ho jako aplikaci, nebo jako plné webové rozhraní Zabbixu přímo v okně – s myší, klávesnicí a velkým monitorem. Funguje i na Macu (aplikace z App Store), Windows připravujeme.</p>
+          <ul class="checks">
+            <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="sc6_b1">Celé webové GUI – dashboardy, mapy, konfigurace – s tlačítky zpět, vpřed a obnovit</span></li>
+            <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="sc6_b2">Zabbix za Cloudflare Zero Trust / mTLS: aplikace přinese klientský certifikát i Access token, takže se na server dostaneš bez zapínání VPN</span></li>
+            <li><svg class="ic"><use href="#i-check"/></svg><span data-i18n="sc6_b3">Přihlásí tě uloženým heslem a zapamatuje si server i režim na příště</span></li>
+          </ul>
+        </div>
+        <div class="sc-media">
+          <div class="desk" id="deskShots">
+            <div class="desk-tabs" role="tablist">
+              <button type="button" class="on" data-shot="assets/scr_desk_picker.jpg" data-i18n="sc6_t1">Výběr serveru</button>
+              <button type="button" data-shot="assets/scr_desk_dash.jpg" data-i18n="sc6_t2">Dashboard</button>
+              <button type="button" data-shot="assets/scr_desk_problems.jpg" data-i18n="sc6_t3">Problémy</button>
+            </div>
+            <div class="desk-screen"><img id="deskImg" src="assets/scr_desk_picker.jpg" alt="ZbxView desktop" loading="lazy" /></div>
+          </div>
+          <p class="sc-cap"><svg class="ic"><use href="#i-tv"/></svg><span data-i18n="sc6_cap"><b>Desktopový režim</b> · plné GUI Zabbixu v okně aplikace</span></p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -369,6 +393,7 @@
         <div class="tabs" role="tablist" id="shotTabs">
           <button type="button" role="tab" data-key="mobile" data-i18n="tab_mobile">Telefon</button>
           <button type="button" role="tab" data-key="tv" data-i18n="tab_tv">TV</button>
+          <button type="button" role="tab" data-key="desktop" data-i18n="tab_desktop">Desktop</button>
           <button type="button" role="tab" data-key="watch" data-i18n="tab_watch">Hodinky</button>
         </div>
       </div>
@@ -693,6 +718,17 @@
       "sc5_tunnel": "tunnel, no open port",
       "sc5_browser": "Browser: sign-in with Google or Microsoft",
       "sc5_cap": "<b>Zero Trust</b> · Zabbix is not visible from the internet, the app is",
+      "sc6_tag": "06 · Desktop",
+      "sc6_h": "All of Zabbix in the app window. No VPN.",
+      "sc6_p": "On Samsung DeX or Motorola Ready For the app starts with a server picker. Open the server as the app, or as the full Zabbix web interface right in the window – with mouse, keyboard and a big monitor. Works on a Mac too (the App Store app); Windows is on the way.",
+      "sc6_b1": "The whole web GUI – dashboards, maps, configuration – with back, forward and refresh",
+      "sc6_b2": "Zabbix behind Cloudflare Zero Trust / mTLS: the app brings its client certificate and Access token, so you reach the server without turning on the VPN",
+      "sc6_b3": "Signs you in with the stored password and remembers the server and the mode for next time",
+      "sc6_t1": "Server picker",
+      "sc6_t2": "Dashboard",
+      "sc6_t3": "Problems",
+      "sc6_cap": "<b>Desktop mode</b> · the full Zabbix GUI in the app window",
+      "tab_desktop": "Desktop",
       "tr6": "Zero Trust: Cloudflare Access + mTLS",
       "sc3_p": "The ZbxView connect module adds “Mobile connect” to Zabbix. Nobody types anything or copies tokens.",
       "sc3_s1": "<b>Open Mobile connect</b> in your Zabbix user settings.",
@@ -902,6 +938,17 @@
       "sc5_tunnel": "Tunnel, kein offener Port",
       "sc5_browser": "Browser: Anmeldung mit Google oder Microsoft",
       "sc5_cap": "<b>Zero Trust</b> · Zabbix ist aus dem Internet nicht sichtbar, die App schon",
+      "sc6_tag": "06 · Desktop",
+      "sc6_h": "Ganz Zabbix im App-Fenster. Ohne VPN.",
+      "sc6_p": "Unter Samsung DeX oder Motorola Ready For startet die App mit einer Serverauswahl. Öffne den Server als App oder als volle Zabbix-Weboberfläche direkt im Fenster – mit Maus, Tastatur und großem Monitor. Läuft auch auf dem Mac (App aus dem App Store), Windows folgt.",
+      "sc6_b1": "Die ganze Web-GUI – Dashboards, Karten, Konfiguration – mit Zurück, Vorwärts und Aktualisieren",
+      "sc6_b2": "Zabbix hinter Cloudflare Zero Trust / mTLS: Die App bringt Client-Zertifikat und Access-Token mit, du erreichst den Server ohne VPN",
+      "sc6_b3": "Meldet dich mit dem gespeicherten Passwort an und merkt sich Server und Modus",
+      "sc6_t1": "Serverauswahl",
+      "sc6_t2": "Dashboard",
+      "sc6_t3": "Probleme",
+      "sc6_cap": "<b>Desktop-Modus</b> · die volle Zabbix-GUI im App-Fenster",
+      "tab_desktop": "Desktop",
       "tr6": "Zero Trust: Cloudflare Access + mTLS",
       "sc3_p": "Das Modul ZbxView connect ergänzt Zabbix um „Mobile connect“. Niemand tippt etwas ab oder kopiert Tokens.",
       "sc3_s1": "<b>Öffnen Sie Mobile connect</b> in den Zabbix-Benutzereinstellungen.",
@@ -1111,6 +1158,17 @@
       "sc5_tunnel": "túnel, sin puertos abiertos",
       "sc5_browser": "Navegador: inicio de sesión con Google o Microsoft",
       "sc5_cap": "<b>Zero Trust</b> · Zabbix no se ve desde internet, la app sí",
+      "sc6_tag": "06 · Escritorio",
+      "sc6_h": "Todo Zabbix en la ventana de la app. Sin VPN.",
+      "sc6_p": "En Samsung DeX o Motorola Ready For la app empieza con un selector de servidor. Ábrelo como app o como la interfaz web completa de Zabbix en la ventana, con ratón, teclado y monitor grande. También en Mac (la app de la App Store); Windows, en camino.",
+      "sc6_b1": "Toda la GUI web – dashboards, mapas, configuración – con atrás, adelante y actualizar",
+      "sc6_b2": "Zabbix detrás de Cloudflare Zero Trust / mTLS: la app aporta su certificado de cliente y el token de Access, así llegas al servidor sin activar la VPN",
+      "sc6_b3": "Inicia sesión con la contraseña guardada y recuerda el servidor y el modo",
+      "sc6_t1": "Selector de servidor",
+      "sc6_t2": "Dashboard",
+      "sc6_t3": "Problemas",
+      "sc6_cap": "<b>Modo escritorio</b> · la GUI completa de Zabbix en la ventana de la app",
+      "tab_desktop": "Escritorio",
       "tr6": "Zero Trust: Cloudflare Access + mTLS",
       "sc3_p": "El módulo ZbxView connect añade a Zabbix «Mobile connect». Nadie teclea nada ni copia tokens.",
       "sc3_s1": "<b>Abre Mobile connect</b> en los ajustes de usuario de Zabbix.",
@@ -1320,6 +1378,17 @@
       "sc5_tunnel": "tunnel, aucun port ouvert",
       "sc5_browser": "Navigateur : connexion avec Google ou Microsoft",
       "sc5_cap": "<b>Zero Trust</b> · Zabbix n’est pas visible depuis internet, l’app oui",
+      "sc6_tag": "06 · Bureau",
+      "sc6_h": "Tout Zabbix dans la fenêtre de l’app. Sans VPN.",
+      "sc6_p": "Sous Samsung DeX ou Motorola Ready For, l’app démarre par le choix du serveur. Ouvrez-le comme app ou comme interface web Zabbix complète dans la fenêtre – souris, clavier et grand écran. Fonctionne aussi sur Mac (app de l’App Store) ; Windows arrive.",
+      "sc6_b1": "Toute l’interface web – tableaux de bord, cartes, configuration – avec précédent, suivant et actualiser",
+      "sc6_b2": "Zabbix derrière Cloudflare Zero Trust / mTLS : l’app apporte son certificat client et le jeton Access, vous atteignez le serveur sans activer le VPN",
+      "sc6_b3": "Vous connecte avec le mot de passe enregistré et mémorise serveur et mode",
+      "sc6_t1": "Choix du serveur",
+      "sc6_t2": "Tableau de bord",
+      "sc6_t3": "Problèmes",
+      "sc6_cap": "<b>Mode bureau</b> · l’interface Zabbix complète dans la fenêtre de l’app",
+      "tab_desktop": "Bureau",
       "tr6": "Zero Trust : Cloudflare Access + mTLS",
       "sc3_p": "Le module ZbxView connect ajoute « Mobile connect » à Zabbix. Personne ne recopie rien ni ne colle de jetons.",
       "sc3_s1": "<b>Ouvrez Mobile connect</b> dans les paramètres utilisateur de Zabbix.",
@@ -1529,6 +1598,17 @@
       "sc5_tunnel": "tunelis, bez atvērta porta",
       "sc5_browser": "Pārlūks: pieteikšanās ar Google vai Microsoft",
       "sc5_cap": "<b>Zero Trust</b> · Zabbix nav redzams no interneta, lietotne ir",
+      "sc6_tag": "06 · Darbvirsma",
+      "sc6_h": "Viss Zabbix lietotnes logā. Bez VPN.",
+      "sc6_p": "Samsung DeX vai Motorola Ready For vidē lietotne sākas ar servera izvēli. Atver to kā lietotni vai kā pilnu Zabbix tīmekļa saskarni tieši logā – ar peli, tastatūru un lielu monitoru. Darbojas arī Mac datorā (lietotne no App Store), Windows drīzumā.",
+      "sc6_b1": "Visa tīmekļa GUI – paneļi, kartes, konfigurācija – ar atpakaļ, uz priekšu un atjaunināt",
+      "sc6_b2": "Zabbix aiz Cloudflare Zero Trust / mTLS: lietotne nodod klienta sertifikātu un Access marķieri, tāpēc serveri sasniedz bez VPN",
+      "sc6_b3": "Pierakstās ar saglabāto paroli un atceras serveri un režīmu",
+      "sc6_t1": "Servera izvēle",
+      "sc6_t2": "Panelis",
+      "sc6_t3": "Problēmas",
+      "sc6_cap": "<b>Darbvirsmas režīms</b> · pilna Zabbix GUI lietotnes logā",
+      "tab_desktop": "Darbvirsma",
       "tr6": "Zero Trust: Cloudflare Access + mTLS",
       "sc3_p": "Modulis ZbxView connect pievieno Zabbix “Tālruņa savienojumu”. Neviens neko neraksta un nekopē pilnvaras.",
       "sc3_s1": "<b>Atveriet Tālruņa savienojumu</b> Zabbix lietotāja iestatījumos.",
@@ -1738,6 +1818,17 @@
       "sc5_tunnel": "túnel, nenhuma porta aberta",
       "sc5_browser": "Navegador: login com Google ou Microsoft",
       "sc5_cap": "<b>Zero Trust</b> · o Zabbix não fica visível na internet, o app sim",
+      "sc6_tag": "06 · Desktop",
+      "sc6_h": "Todo o Zabbix na janela da app. Sem VPN.",
+      "sc6_p": "No Samsung DeX ou Motorola Ready For a app começa com a escolha do servidor. Abra-o como app ou como a interface web completa do Zabbix na janela – com rato, teclado e monitor grande. Funciona também no Mac (app da App Store); Windows em breve.",
+      "sc6_b1": "Toda a GUI web – dashboards, mapas, configuração – com voltar, avançar e atualizar",
+      "sc6_b2": "Zabbix atrás do Cloudflare Zero Trust / mTLS: a app leva o certificado de cliente e o token Access, chega ao servidor sem ligar a VPN",
+      "sc6_b3": "Inicia sessão com a senha guardada e lembra o servidor e o modo",
+      "sc6_t1": "Escolha do servidor",
+      "sc6_t2": "Dashboard",
+      "sc6_t3": "Problemas",
+      "sc6_cap": "<b>Modo desktop</b> · a GUI completa do Zabbix na janela da app",
+      "tab_desktop": "Desktop",
       "tr6": "Zero Trust: Cloudflare Access + mTLS",
       "sc3_p": "O módulo ZbxView connect adiciona “Mobile connect” ao Zabbix. Ninguém digita nada nem copia tokens.",
       "sc3_s1": "<b>Abra o Mobile connect</b> nas configurações do seu usuário no Zabbix.",
@@ -1947,6 +2038,17 @@
       "sc5_tunnel": "туннель, без открытых портов",
       "sc5_browser": "Браузер: вход через Google или Microsoft",
       "sc5_cap": "<b>Zero Trust</b> · Zabbix не виден из интернета, приложение — да",
+      "sc6_tag": "06 · Рабочий стол",
+      "sc6_h": "Весь Zabbix в окне приложения. Без VPN.",
+      "sc6_p": "В Samsung DeX или Motorola Ready For приложение начинается с выбора сервера. Откройте его как приложение или как полный веб-интерфейс Zabbix прямо в окне – с мышью, клавиатурой и большим монитором. Работает и на Mac (приложение из App Store), Windows – скоро.",
+      "sc6_b1": "Весь веб-интерфейс – дашборды, карты, настройка – с кнопками назад, вперёд и обновить",
+      "sc6_b2": "Zabbix за Cloudflare Zero Trust / mTLS: приложение передаёт клиентский сертификат и токен Access, сервер доступен без VPN",
+      "sc6_b3": "Входит с сохранённым паролем и запоминает сервер и режим",
+      "sc6_t1": "Выбор сервера",
+      "sc6_t2": "Дашборд",
+      "sc6_t3": "Проблемы",
+      "sc6_cap": "<b>Режим рабочего стола</b> · полный интерфейс Zabbix в окне приложения",
+      "tab_desktop": "Рабочий стол",
       "tr6": "Zero Trust: Cloudflare Access + mTLS",
       "sc3_p": "Модуль ZbxView connect добавляет в Zabbix «Mobile connect». Никому не нужно ничего вводить или копировать токены.",
       "sc3_s1": "<b>Откройте Mobile connect</b> в настройках пользователя Zabbix.",
@@ -2156,6 +2258,17 @@
       "sc5_tunnel": "tunnel, nessuna porta aperta",
       "sc5_browser": "Browser: accesso con Google o Microsoft",
       "sc5_cap": "<b>Zero Trust</b> · Zabbix non è visibile da internet, l’app sì",
+      "sc6_tag": "06 · Desktop",
+      "sc6_h": "Tutto Zabbix nella finestra dell’app. Senza VPN.",
+      "sc6_p": "Su Samsung DeX o Motorola Ready For l’app parte con la scelta del server. Aprilo come app o come interfaccia web completa di Zabbix nella finestra – con mouse, tastiera e monitor grande. Funziona anche su Mac (app dall’App Store), Windows in arrivo.",
+      "sc6_b1": "Tutta la GUI web – dashboard, mappe, configurazione – con indietro, avanti e aggiorna",
+      "sc6_b2": "Zabbix dietro Cloudflare Zero Trust / mTLS: l’app porta il certificato client e il token Access, raggiungi il server senza accendere la VPN",
+      "sc6_b3": "Accede con la password salvata e ricorda server e modalità",
+      "sc6_t1": "Scelta del server",
+      "sc6_t2": "Dashboard",
+      "sc6_t3": "Problemi",
+      "sc6_cap": "<b>Modalità desktop</b> · la GUI completa di Zabbix nella finestra dell’app",
+      "tab_desktop": "Desktop",
       "tr6": "Zero Trust: Cloudflare Access + mTLS",
       "sc3_p": "Il modulo ZbxView connect aggiunge “Mobile connect” a Zabbix. Nessuno deve digitare nulla o copiare token.",
       "sc3_s1": "<b>Apri Mobile connect</b> nelle impostazioni utente di Zabbix.",
@@ -2365,6 +2478,17 @@
       "sc5_tunnel": "tunel, bez otwartego portu",
       "sc5_browser": "Przeglądarka: logowanie przez Google lub Microsoft",
       "sc5_cap": "<b>Zero Trust</b> · Zabbix nie jest widoczny z internetu, aplikacja tak",
+      "sc6_tag": "06 · Desktop",
+      "sc6_h": "Cały Zabbix w oknie aplikacji. Bez VPN.",
+      "sc6_p": "Na Samsung DeX lub Motorola Ready For aplikacja startuje od wyboru serwera. Otwórz go jako aplikację albo jako pełny interfejs WWW Zabbix w oknie – z myszą, klawiaturą i dużym monitorem. Działa też na Macu (aplikacja z App Store), Windows wkrótce.",
+      "sc6_b1": "Całe GUI WWW – dashboardy, mapy, konfiguracja – z przyciskami wstecz, dalej i odśwież",
+      "sc6_b2": "Zabbix za Cloudflare Zero Trust / mTLS: aplikacja przekazuje certyfikat klienta i token Access, więc dostaniesz się do serwera bez włączania VPN",
+      "sc6_b3": "Loguje zapisanym hasłem i pamięta serwer oraz tryb",
+      "sc6_t1": "Wybór serwera",
+      "sc6_t2": "Dashboard",
+      "sc6_t3": "Problemy",
+      "sc6_cap": "<b>Tryb desktop</b> · pełne GUI Zabbix w oknie aplikacji",
+      "tab_desktop": "Desktop",
       "tr6": "Zero Trust: Cloudflare Access + mTLS",
       "sc3_p": "Moduł ZbxView connect dodaje do Zabbixa „Mobile connect”. Nikt niczego nie wpisuje ani nie kopiuje tokenów.",
       "sc3_s1": "<b>Otwórz Mobile connect</b> w ustawieniach użytkownika Zabbixa.",
@@ -2574,6 +2698,17 @@
       "sc5_tunnel": "トンネル、開放ポートなし",
       "sc5_browser": "ブラウザー：Google または Microsoft でサインイン",
       "sc5_cap": "<b>Zero Trust</b> · Zabbix はインターネットから見えず、アプリだけが届きます",
+      "sc6_tag": "06 · デスクトップ",
+      "sc6_h": "Zabbix のすべてをアプリのウィンドウで。VPN 不要。",
+      "sc6_p": "Samsung DeX や Motorola Ready For では、アプリはサーバー選択から始まります。アプリとして、またはウィンドウ内で Zabbix の完全な Web インターフェースとして開けます。マウス、キーボード、大きなモニターで。Mac でも動作します (App Store のアプリ)。Windows は準備中です。",
+      "sc6_b1": "Web GUI のすべて – ダッシュボード、マップ、設定 – 戻る・進む・更新つき",
+      "sc6_b2": "Cloudflare Zero Trust / mTLS の背後の Zabbix: アプリがクライアント証明書と Access トークンを使うので、VPN をオンにせずにサーバーへ届きます",
+      "sc6_b3": "保存したパスワードでサインインし、サーバーとモードを記憶します",
+      "sc6_t1": "サーバー選択",
+      "sc6_t2": "ダッシュボード",
+      "sc6_t3": "障害",
+      "sc6_cap": "<b>デスクトップモード</b> · アプリのウィンドウで Zabbix の完全な GUI",
+      "tab_desktop": "デスクトップ",
       "tr6": "Zero Trust：Cloudflare Access + mTLS",
       "sc3_p": "ZbxView connect モジュールは Zabbix に「Mobile connect」を追加します。入力やトークンのコピーは一切不要です。",
       "sc3_s1": "Zabbix のユーザー設定で <b>Mobile connect を開きます</b>。",
@@ -2783,6 +2918,17 @@
       "sc5_tunnel": "тунель, без відкритого порту",
       "sc5_browser": "Браузер: вхід через Google або Microsoft",
       "sc5_cap": "<b>Zero Trust</b> · Zabbix не видно з інтернету, застосунок — бачить",
+      "sc6_tag": "06 · Робочий стіл",
+      "sc6_h": "Увесь Zabbix у вікні застосунку. Без VPN.",
+      "sc6_p": "У Samsung DeX або Motorola Ready For застосунок починається з вибору сервера. Відкрийте його як застосунок або як повний вебінтерфейс Zabbix просто у вікні – з мишею, клавіатурою й великим монітором. Працює й на Mac (застосунок з App Store), Windows – незабаром.",
+      "sc6_b1": "Увесь вебінтерфейс – дашборди, мапи, налаштування – з кнопками назад, уперед і оновити",
+      "sc6_b2": "Zabbix за Cloudflare Zero Trust / mTLS: застосунок передає клієнтський сертифікат і токен Access, тож сервер доступний без увімкнення VPN",
+      "sc6_b3": "Входить зі збереженим паролем і запам’ятовує сервер і режим",
+      "sc6_t1": "Вибір сервера",
+      "sc6_t2": "Дашборд",
+      "sc6_t3": "Проблеми",
+      "sc6_cap": "<b>Режим робочого столу</b> · повний інтерфейс Zabbix у вікні застосунку",
+      "tab_desktop": "Робочий стіл",
       "tr6": "Zero Trust: Cloudflare Access + mTLS",
       "sc3_p": "Модуль ZbxView connect додає в Zabbix розділ «Mobile connect». Ніхто нічого не вводить і не копіює токени.",
       "sc3_s1": "<b>Відкрийте Mobile connect</b> у налаштуваннях користувача Zabbix.",
@@ -2992,6 +3138,17 @@
       "sc5_tunnel": "tunel, žiadny otvorený port",
       "sc5_browser": "Prehliadač: prihlásenie cez Google alebo Microsoft",
       "sc5_cap": "<b>Zero Trust</b> · Zabbix nie je viditeľný z internetu, aplikácia áno",
+      "sc6_tag": "06 · Desktop",
+      "sc6_h": "Celý Zabbix v okne aplikácie. Bez VPN.",
+      "sc6_p": "Na Samsung DeX alebo Motorola Ready For začne aplikácia výberom servera. Otvoríš ho ako aplikáciu, alebo ako plné webové rozhranie Zabbixu priamo v okne – s myšou, klávesnicou a veľkým monitorom. Funguje aj na Macu (aplikácia z App Store), Windows pripravujeme.",
+      "sc6_b1": "Celé webové GUI – dashboardy, mapy, konfigurácia – s tlačidlami späť, dopredu a obnoviť",
+      "sc6_b2": "Zabbix za Cloudflare Zero Trust / mTLS: aplikácia prinesie klientský certifikát aj Access token, takže sa na server dostaneš bez zapínania VPN",
+      "sc6_b3": "Prihlási ťa uloženým heslom a zapamätá si server aj režim",
+      "sc6_t1": "Výber servera",
+      "sc6_t2": "Dashboard",
+      "sc6_t3": "Problémy",
+      "sc6_cap": "<b>Desktopový režim</b> · plné GUI Zabbixu v okne aplikácie",
+      "tab_desktop": "Desktop",
       "tr6": "Zero Trust: Cloudflare Access + mTLS",
       "sc3_p": "Modul ZbxView connect pridá do Zabbixu „Mobile connect“. Nikto nič neprepisuje ani nekopíruje tokeny.",
       "sc3_s1": "<b>Otvorte Mobile connect</b> v nastaveniach používateľa v Zabbixe.",
@@ -3201,6 +3358,17 @@
       "sc5_tunnel": "tünel, açık port yok",
       "sc5_browser": "Tarayıcı: Google veya Microsoft ile oturum açma",
       "sc5_cap": "<b>Zero Trust</b> · Zabbix internetten görünmez, uygulama görür",
+      "sc6_tag": "06 · Masaüstü",
+      "sc6_h": "Tüm Zabbix uygulama penceresinde. VPN yok.",
+      "sc6_p": "Samsung DeX veya Motorola Ready For üzerinde uygulama sunucu seçimiyle başlar. Sunucuyu uygulama olarak ya da pencerede tam Zabbix web arayüzü olarak açın – fare, klavye ve büyük monitörle. Mac’te de çalışır (App Store uygulaması); Windows yolda.",
+      "sc6_b1": "Tüm web arayüzü – panolar, haritalar, yapılandırma – geri, ileri ve yenile ile",
+      "sc6_b2": "Cloudflare Zero Trust / mTLS arkasındaki Zabbix: uygulama istemci sertifikasını ve Access belirtecini getirir, VPN açmadan sunucuya ulaşırsınız",
+      "sc6_b3": "Kayıtlı parolayla oturum açar, sunucuyu ve modu hatırlar",
+      "sc6_t1": "Sunucu seçimi",
+      "sc6_t2": "Pano",
+      "sc6_t3": "Sorunlar",
+      "sc6_cap": "<b>Masaüstü modu</b> · uygulama penceresinde tam Zabbix arayüzü",
+      "tab_desktop": "Masaüstü",
       "tr6": "Zero Trust: Cloudflare Access + mTLS",
       "sc3_p": "ZbxView connect modülü Zabbix'e “Mobile connect” ekler. Kimse bir şey yazmaz ya da token kopyalamaz.",
       "sc3_s1": "Zabbix kullanıcı ayarlarınızda <b>Mobile connect'i açın</b>.",
@@ -3410,6 +3578,17 @@
       "sc5_tunnel": "隧道，无需开放端口",
       "sc5_browser": "浏览器：使用 Google 或 Microsoft 登录",
       "sc5_cap": "<b>零信任</b> · Zabbix 在互联网上不可见，应用却能访问",
+      "sc6_tag": "06 · 桌面",
+      "sc6_h": "整个 Zabbix 就在应用窗口里。无需 VPN。",
+      "sc6_p": "在 Samsung DeX 或 Motorola Ready For 上，应用从选择服务器开始。可以以应用方式打开，或直接在窗口中打开完整的 Zabbix 网页界面——配合鼠标、键盘和大显示器。也可在 Mac 上使用（App Store 应用）；Windows 即将推出。",
+      "sc6_b1": "完整的网页界面——仪表板、地图、配置——带后退、前进和刷新",
+      "sc6_b2": "Cloudflare Zero Trust / mTLS 后面的 Zabbix：应用自带客户端证书和 Access 令牌，无需开启 VPN 即可访问服务器",
+      "sc6_b3": "使用保存的密码登录，并记住服务器和模式",
+      "sc6_t1": "选择服务器",
+      "sc6_t2": "仪表板",
+      "sc6_t3": "问题",
+      "sc6_cap": "<b>桌面模式</b> · 应用窗口中的完整 Zabbix 界面",
+      "tab_desktop": "桌面",
       "tr6": "零信任：Cloudflare Access + mTLS",
       "sc3_p": "ZbxView connect 模块为 Zabbix 添加“Mobile connect”。无需输入任何内容，也无需复制令牌。",
       "sc3_s1": "在 Zabbix 用户设置中<b>打开 Mobile connect</b>。",
@@ -3619,6 +3798,17 @@
       "sc5_tunnel": "터널, 열린 포트 없음",
       "sc5_browser": "브라우저: Google 또는 Microsoft로 로그인",
       "sc5_cap": "<b>Zero Trust</b> · Zabbix는 인터넷에 보이지 않지만 앱은 접속됩니다",
+      "sc6_tag": "06 · 데스크톱",
+      "sc6_h": "앱 창 안의 Zabbix 전체. VPN 없이.",
+      "sc6_p": "Samsung DeX나 Motorola Ready For에서는 앱이 서버 선택으로 시작합니다. 앱으로 열거나 창 안에서 전체 Zabbix 웹 인터페이스로 엽니다. 마우스, 키보드, 큰 모니터와 함께. Mac에서도 작동합니다(App Store 앱). Windows는 준비 중입니다.",
+      "sc6_b1": "웹 GUI 전체 – 대시보드, 맵, 구성 – 뒤로, 앞으로, 새로고침 포함",
+      "sc6_b2": "Cloudflare Zero Trust / mTLS 뒤의 Zabbix: 앱이 클라이언트 인증서와 Access 토큰을 가져오므로 VPN을 켜지 않고도 서버에 접속합니다",
+      "sc6_b3": "저장된 비밀번호로 로그인하고 서버와 모드를 기억합니다",
+      "sc6_t1": "서버 선택",
+      "sc6_t2": "대시보드",
+      "sc6_t3": "문제",
+      "sc6_cap": "<b>데스크톱 모드</b> · 앱 창의 전체 Zabbix GUI",
+      "tab_desktop": "데스크톱",
       "tr6": "Zero Trust: Cloudflare Access + mTLS",
       "sc3_p": "ZbxView connect 모듈은 Zabbix에 “Mobile connect”를 추가합니다. 아무것도 입력하거나 토큰을 복사할 필요가 없습니다.",
       "sc3_s1": "Zabbix 사용자 설정에서 <b>Mobile connect를 엽니다</b>.",
@@ -3820,6 +4010,7 @@
       mobile: { w: 250, h: 514, step: 290 },
       tablet: { w: 560, h: 350, step: 440 },
       tv:     { w: 600, h: 338, step: 460 },
+      desktop: { w: 600, h: 348, step: 460 },
       watch:  { w: 240, h: 240, step: 280 }
     };
     var tabsEl = document.getElementById('shotTabs');
@@ -4011,6 +4202,19 @@
       fetch('assets/changelog.json').then(function (r) { return r.json(); }).then(function (d) {
         data = d; lang = (document.documentElement.lang || 'cs').slice(0, 2); render();
       }).catch(function () { document.getElementById('history').hidden = true; });
+    })();
+  </script>
+  <script>
+    // Desktop mode showcase: the three screens behind the tabs.
+    (function () {
+      var box = document.getElementById('deskShots'); if (!box) return;
+      var img = document.getElementById('deskImg');
+      box.querySelectorAll('[data-shot]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          box.querySelectorAll('[data-shot]').forEach(function (x) { x.classList.toggle('on', x === b); });
+          img.src = b.dataset.shot;
+        });
+      });
     })();
   </script>
 </body>
