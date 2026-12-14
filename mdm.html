@@ -88,12 +88,12 @@
         <tr>
           <td><code>kiosk_page_seconds</code></td>
           <td data-i18n="t_int">číslo</td>
-          <td data-i18n="k_kspeed">Jak rychle se v kiosku střídají stránky dashboardu: sekundy na stránku (5–3600), <code>0</code> = podle Zabbixu (doba stránky z dashboardu, jinak 30 s). Volba v Nastavení › TV / Kiosk se uživateli zamkne. Připravujeme (0.73).</td>
+          <td data-i18n="k_kspeed">Jak rychle se v kiosku střídají stránky dashboardu: sekundy na stránku (5–3600), <code>0</code> = podle Zabbixu (doba stránky z dashboardu, jinak 30 s). Volba v Nastavení › TV / Kiosk se uživateli zamkne. Připravujeme (1.73).</td>
         </tr>
         <tr>
           <td><code>kiosk_rotate_always</code></td>
           <td data-i18n="t_bool4">ano/ne</td>
-          <td data-i18n="k_krot">Stránky dashboardu se v kiosku střídají i tehdy, když dashboard nemá v Zabbixu zapnuté „Spustit prezentaci automaticky“. Volba se uživateli zamkne. Připravujeme (0.73).</td>
+          <td data-i18n="k_krot">Stránky dashboardu se v kiosku střídají i tehdy, když dashboard nemá v Zabbixu zapnuté „Spustit prezentaci automaticky“. Volba se uživateli zamkne. Připravujeme (1.73).</td>
         </tr>
         <tr>
           <td><code>allow_self_signed</code></td>
@@ -308,8 +308,8 @@ startActivity(i);</code></pre>
       k_kdash: "ID of the dashboard this screen shows full-screen. Give each device a different one and every display shows its own board; it overrides whatever was picked on the device and uses the server from this policy.",
       k_kname: "Label shown for that dashboard. Cosmetic — the ID above decides what is displayed.",
       t_int: "number",
-      k_kspeed: "How fast kiosk mode rotates the dashboard pages: seconds per page (5–3600), <code>0</code> = as set in Zabbix (the page period from the dashboard, otherwise 30 s). The option in Settings › TV / Kiosk is locked for the user. Coming soon (0.73).",
-      k_krot: "Kiosk mode rotates the dashboard pages even when the dashboard does not have “Start slideshow automatically” on in Zabbix. The option is locked for the user. Coming soon (0.73).",
+      k_kspeed: "How fast kiosk mode rotates the dashboard pages: seconds per page (5–3600), <code>0</code> = as set in Zabbix (the page period from the dashboard, otherwise 30 s). The option in Settings › TV / Kiosk is locked for the user. Coming soon (1.73).",
+      k_krot: "Kiosk mode rotates the dashboard pages even when the dashboard does not have “Start slideshow automatically” on in Zabbix. The option is locked for the user. Coming soon (1.73).",
       k_disp: "Shows the <strong>Displays</strong> key in the header: the signage displays managed by the ZbxView MDM module for Zabbix, with restart app, reboot device, switch on and standby (as the Zabbix scripts allow the user). Wins over the setting from a QR code."
     };
     var DE = {
@@ -393,8 +393,8 @@ startActivity(i);</code></pre>
       k_kdash: "ID des Dashboards, das dieser Bildschirm im Vollbild zeigt. Geben Sie jedem Gerät ein anderes, und jedes Display zeigt seine eigene Tafel; überschreibt die Auswahl am Gerät und nutzt den Server aus dieser Richtlinie.",
       k_kname: "Angezeigte Bezeichnung dieses Dashboards. Nur kosmetisch — was angezeigt wird, bestimmt die ID oben.",
       t_int: "Zahl",
-      k_kspeed: "Wie schnell der Kioskmodus die Dashboard-Seiten wechselt: Sekunden pro Seite (5–3600), <code>0</code> = wie in Zabbix (Seitendauer aus dem Dashboard, sonst 30 s). Die Option unter Einstellungen › TV / Kiosk ist für den Benutzer gesperrt. Demnächst (0.73).",
-      k_krot: "Der Kioskmodus wechselt die Dashboard-Seiten auch dann, wenn im Dashboard in Zabbix „Diashow automatisch starten“ aus ist. Die Option ist für den Benutzer gesperrt. Demnächst (0.73).",
+      k_kspeed: "Wie schnell der Kioskmodus die Dashboard-Seiten wechselt: Sekunden pro Seite (5–3600), <code>0</code> = wie in Zabbix (Seitendauer aus dem Dashboard, sonst 30 s). Die Option unter Einstellungen › TV / Kiosk ist für den Benutzer gesperrt. Demnächst (1.73).",
+      k_krot: "Der Kioskmodus wechselt die Dashboard-Seiten auch dann, wenn im Dashboard in Zabbix „Diashow automatisch starten“ aus ist. Die Option ist für den Benutzer gesperrt. Demnächst (1.73).",
       k_disp: "Zeigt in der Kopfzeile die Taste <strong>Displays</strong>: die vom Modul ZbxView MDM für Zabbix verwalteten Signage-Displays mit App-Neustart, Geräteneustart, Einschalten und Standby (soweit die Zabbix-Skripte es dem Nutzer erlauben). Hat Vorrang vor der Einstellung aus einem QR-Code."
     };
     var ES = {
@@ -478,8 +478,8 @@ startActivity(i);</code></pre>
       k_kdash: "ID del dashboard que esta pantalla muestra a pantalla completa. Da a cada dispositivo uno distinto y cada pantalla mostrará su propio panel; anula lo elegido en el dispositivo y usa el servidor de esta política.",
       k_kname: "Etiqueta que se muestra para ese dashboard. Solo estética: lo que se muestra lo decide el ID de arriba.",
       t_int: "número",
-      k_kspeed: "Con qué rapidez el modo kiosco alterna las páginas del dashboard: segundos por página (5–3600), <code>0</code> = según Zabbix (duración de la página del dashboard; si no, 30 s). La opción en Ajustes › TV / Kiosco queda bloqueada para el usuario. Próximamente (0.73).",
-      k_krot: "El modo kiosco alterna las páginas del dashboard aunque el dashboard no tenga activado en Zabbix «Iniciar presentación automáticamente». La opción queda bloqueada para el usuario. Próximamente (0.73).",
+      k_kspeed: "Con qué rapidez el modo kiosco alterna las páginas del dashboard: segundos por página (5–3600), <code>0</code> = según Zabbix (duración de la página del dashboard; si no, 30 s). La opción en Ajustes › TV / Kiosco queda bloqueada para el usuario. Próximamente (1.73).",
+      k_krot: "El modo kiosco alterna las páginas del dashboard aunque el dashboard no tenga activado en Zabbix «Iniciar presentación automáticamente». La opción queda bloqueada para el usuario. Próximamente (1.73).",
       k_disp: "Muestra en la cabecera el botón <strong>Pantallas</strong>: las pantallas de señalización gestionadas por el módulo ZbxView MDM para Zabbix, con reiniciar la aplicación, reiniciar el dispositivo, encender y reposo (según lo que los scripts de Zabbix permitan al usuario). Tiene prioridad sobre el ajuste de un código QR."
     };
     var FR = {
@@ -563,8 +563,8 @@ startActivity(i);</code></pre>
       k_kdash: "ID du dashboard que cet écran affiche en plein écran. Donnez-en un différent à chaque appareil et chaque écran affichera son propre tableau ; il remplace le choix fait sur l’appareil et utilise le serveur de cette politique.",
       k_kname: "Libellé affiché pour ce dashboard. Purement cosmétique — c’est l’ID ci-dessus qui décide de ce qui s’affiche.",
       t_int: "nombre",
-      k_kspeed: "Vitesse de rotation des pages du tableau de bord en mode kiosque : secondes par page (5–3600), <code>0</code> = selon Zabbix (durée de la page définie dans le tableau de bord, sinon 30 s). L’option dans Réglages › TV / Kiosque est verrouillée pour l’utilisateur. Bientôt (0.73).",
-      k_krot: "Le mode kiosque fait tourner les pages même si le tableau de bord n’a pas « Démarrer le diaporama automatiquement » activé dans Zabbix. L’option est verrouillée pour l’utilisateur. Bientôt (0.73).",
+      k_kspeed: "Vitesse de rotation des pages du tableau de bord en mode kiosque : secondes par page (5–3600), <code>0</code> = selon Zabbix (durée de la page définie dans le tableau de bord, sinon 30 s). L’option dans Réglages › TV / Kiosque est verrouillée pour l’utilisateur. Bientôt (1.73).",
+      k_krot: "Le mode kiosque fait tourner les pages même si le tableau de bord n’a pas « Démarrer le diaporama automatiquement » activé dans Zabbix. L’option est verrouillée pour l’utilisateur. Bientôt (1.73).",
       k_disp: "Affiche dans l’en-tête le bouton <strong>Écrans</strong> : les écrans d’affichage dynamique gérés par le module ZbxView MDM pour Zabbix, avec redémarrage de l’application, redémarrage de l’appareil, allumage et veille (selon ce que les scripts Zabbix autorisent à l’utilisateur). Prime sur le réglage issu d’un QR code."
     };
     var LV = {
@@ -648,8 +648,8 @@ startActivity(i);</code></pre>
       k_kdash: "Informācijas paneļa ID, ko šis ekrāns rāda pilnekrānā. Katrai ierīcei dodiet citu, un katrs ekrāns rādīs savu paneli; tas aizstāj ierīcē izvēlēto un izmanto serveri no šīs politikas.",
       k_kname: "Šim panelim rādītais nosaukums. Tikai kosmētisks — ko rādīt, nosaka augstāk norādītais ID.",
       t_int: "skaitlis",
-      k_kspeed: "Cik ātri kioska režīms maina paneļa lapas: sekundes uz lapu (5–3600), <code>0</code> = kā Zabbix (lapas ilgums no paneļa, citādi 30 s). Opcija Iestatījumi › TV / Kiosks lietotājam ir bloķēta. Drīzumā (0.73).",
-      k_krot: "Kioska režīms maina paneļa lapas arī tad, ja panelim Zabbix nav ieslēgts „Automātiski sākt slīdrādi“. Opcija lietotājam ir bloķēta. Drīzumā (0.73).",
+      k_kspeed: "Cik ātri kioska režīms maina paneļa lapas: sekundes uz lapu (5–3600), <code>0</code> = kā Zabbix (lapas ilgums no paneļa, citādi 30 s). Opcija Iestatījumi › TV / Kiosks lietotājam ir bloķēta. Drīzumā (1.73).",
+      k_krot: "Kioska režīms maina paneļa lapas arī tad, ja panelim Zabbix nav ieslēgts „Automātiski sākt slīdrādi“. Opcija lietotājam ir bloķēta. Drīzumā (1.73).",
       k_disp: "Galvenē parāda pogu <strong>Ekrāni</strong>: signage ekrāni, ko pārvalda Zabbix modulis ZbxView MDM, ar lietotnes restartu, ierīces restartu, ieslēgšanu un gaidstāvi (ciktāl Zabbix skripti to lietotājam atļauj). Ir prioritāra pār iestatījumu no QR koda."
     };
     var UK = {
@@ -733,8 +733,8 @@ startActivity(i);</code></pre>
       "k_kdash": "ID дашборда, який цей екран показує на весь екран. Дайте кожному пристрою інший, і кожен дисплей показуватиме свою дошку; значення переважає вибір на пристрої й використовує сервер із цієї політики.",
       "k_kname": "Підпис для цього дашборда. Лише косметика — що показується, визначає ID вище.",
       "t_int": "число",
-      "k_kspeed": "Як швидко режим кіоску перемикає сторінки дашборда: секунди на сторінку (5–3600), <code>0</code> = як у Zabbix (тривалість сторінки з дашборда, інакше 30 с). Параметр у Налаштування › TV / Кіоск для користувача заблоковано. Незабаром (0.73).",
-      "k_krot": "Режим кіоску перемикає сторінки, навіть якщо в дашборді в Zabbix не ввімкнено «Запускати слайд-шоу автоматично». Параметр для користувача заблоковано. Незабаром (0.73).",
+      "k_kspeed": "Як швидко режим кіоску перемикає сторінки дашборда: секунди на сторінку (5–3600), <code>0</code> = як у Zabbix (тривалість сторінки з дашборда, інакше 30 с). Параметр у Налаштування › TV / Кіоск для користувача заблоковано. Незабаром (1.73).",
+      "k_krot": "Режим кіоску перемикає сторінки, навіть якщо в дашборді в Zabbix не ввімкнено «Запускати слайд-шоу автоматично». Параметр для користувача заблоковано. Незабаром (1.73).",
       "t_tiles": "text",
       "k_tilesorder": "Which overview tiles the managed server shows and in which order, comma-separated: <code>servers</code>, <code>dashboards</code>, <code>latest</code>, <code>events</code>, <code>maintenance</code>, <code>oncall</code>, <code>apm</code>, <code>tmobile</code>, <code>displays</code> – e.g. <code>dashboards,events,maintenance</code>. Up to 6 (6 = icons only); the user cannot change them. Wins over <code>tile_*</code>. From 0.71.",
       "t_tiles": "Text",
@@ -842,8 +842,8 @@ startActivity(i);</code></pre>
       "k_kdash": "ID dashboardu, ktorý táto obrazovka zobrazuje na celú obrazovku. Dajte každému zariadeniu iné a každý displej ukáže vlastnú tabuľu; prepíše to, čo bolo zvolené v zariadení, a použije server z tejto politiky.",
       "k_kname": "Popis zobrazený pre tento dashboard. Len kozmetický — o tom, čo sa zobrazí, rozhoduje ID vyššie.",
       "t_int": "číslo",
-      "k_kspeed": "Ako rýchlo sa v kiosku striedajú stránky dashboardu: sekundy na stránku (5–3600), <code>0</code> = podľa Zabbixu (doba stránky z dashboardu, inak 30 s). Voľba v Nastavenia › TV / Kiosk sa používateľovi zamkne. Pripravujeme (0.73).",
-      "k_krot": "Stránky dashboardu sa v kiosku striedajú aj vtedy, keď dashboard nemá v Zabbixe zapnuté „Spustiť prezentáciu automaticky“. Voľba sa používateľovi zamkne. Pripravujeme (0.73).",
+      "k_kspeed": "Ako rýchlo sa v kiosku striedajú stránky dashboardu: sekundy na stránku (5–3600), <code>0</code> = podľa Zabbixu (doba stránky z dashboardu, inak 30 s). Voľba v Nastavenia › TV / Kiosk sa používateľovi zamkne. Pripravujeme (1.73).",
+      "k_krot": "Stránky dashboardu sa v kiosku striedajú aj vtedy, keď dashboard nemá v Zabbixe zapnuté „Spustiť prezentáciu automaticky“. Voľba sa používateľovi zamkne. Pripravujeme (1.73).",
       "t_tiles": "text",
       "k_tilesorder": "Ktoré dlaždice hore v Prehľade spravovaný server ukáže a v akom poradí, oddelené čiarkou: <code>servers</code>, <code>dashboards</code>, <code>latest</code>, <code>events</code>, <code>maintenance</code>, <code>oncall</code>, <code>apm</code>, <code>tmobile</code>, <code>displays</code> – napr. <code>dashboards,events,maintenance</code>. Najviac 6 (pri 6 len ikony), používateľ ich nezmení. Má prednosť pred <code>tile_*</code>. Od verzie 0.71.",
       "t_tile": "true / false / prázdne",
@@ -931,8 +931,8 @@ startActivity(i);</code></pre>
       "k_kdash": "Bu ekranın tam ekran gösterdiği panonun kimliği. Her cihaza farklı bir tane verin, her ekran kendi panosunu gösterir; cihazda seçilmiş olanı geçersiz kılar ve bu politikadaki sunucuyu kullanır.",
       "k_kname": "O pano için gösterilen etiket. Yalnızca görünüm içindir — neyin gösterileceğine yukarıdaki kimlik karar verir.",
       "t_int": "sayı",
-      "k_kspeed": "Kiosk modunun pano sayfalarını ne kadar hızlı değiştirdiği: sayfa başına saniye (5–3600), <code>0</code> = Zabbix’teki gibi (panodaki sayfa süresi, yoksa 30 sn). Ayarlar › TV / Kiosk’taki seçenek kullanıcı için kilitlenir. Yakında (0.73).",
-      "k_krot": "Kiosk modu, panoda Zabbix’te “Slayt gösterisini otomatik başlat” kapalı olsa bile sayfaları değiştirir. Seçenek kullanıcı için kilitlenir. Yakında (0.73).",
+      "k_kspeed": "Kiosk modunun pano sayfalarını ne kadar hızlı değiştirdiği: sayfa başına saniye (5–3600), <code>0</code> = Zabbix’teki gibi (panodaki sayfa süresi, yoksa 30 sn). Ayarlar › TV / Kiosk’taki seçenek kullanıcı için kilitlenir. Yakında (1.73).",
+      "k_krot": "Kiosk modu, panoda Zabbix’te “Slayt gösterisini otomatik başlat” kapalı olsa bile sayfaları değiştirir. Seçenek kullanıcı için kilitlenir. Yakında (1.73).",
       "t_tiles": "metin",
       "k_tilesorder": "Yönetilen sunucunun Genel bakış'ta hangi kutucukları hangi sırayla göstereceği, virgülle ayrılmış: <code>servers</code>, <code>dashboards</code>, <code>latest</code>, <code>events</code>, <code>maintenance</code>, <code>oncall</code>, <code>apm</code>, <code>tmobile</code>, <code>displays</code> – ör. <code>dashboards,events,maintenance</code>. En fazla 6 (6'da yalnızca simgeler); kullanıcı değiştiremez. <code>tile_*</code> anahtarlarından önceliklidir. 0.71'den itibaren.",
       "t_tile": "true / false / boş",
@@ -1109,8 +1109,8 @@ startActivity(i);</code></pre>
       "k_kdash": "이 화면이 전체 화면으로 표시할 대시보드 ID. 기기마다 다르게 지정하면 디스플레이마다 고유한 보드를 표시합니다. 기기에서 선택한 것을 덮어쓰며 이 정책의 서버를 사용합니다.",
       "k_kname": "해당 대시보드에 표시되는 레이블. 표시용일 뿐이며, 무엇을 표시할지는 위의 ID가 결정합니다.",
       "t_int": "숫자",
-      "k_kspeed": "키오스크 모드에서 대시보드 페이지가 바뀌는 속도: 페이지당 초(5–3600), <code>0</code> = Zabbix 설정대로(대시보드의 페이지 표시 시간, 없으면 30초). 설정 › TV / 키오스크의 옵션은 사용자에게 잠깁니다. 출시 예정(0.73).",
-      "k_krot": "Zabbix에서 대시보드에 “슬라이드쇼 자동 시작”이 꺼져 있어도 키오스크 모드가 페이지를 바꿉니다. 옵션은 사용자에게 잠깁니다. 출시 예정(0.73).",
+      "k_kspeed": "키오스크 모드에서 대시보드 페이지가 바뀌는 속도: 페이지당 초(5–3600), <code>0</code> = Zabbix 설정대로(대시보드의 페이지 표시 시간, 없으면 30초). 설정 › TV / 키오스크의 옵션은 사용자에게 잠깁니다. 출시 예정(1.73).",
+      "k_krot": "Zabbix에서 대시보드에 “슬라이드쇼 자동 시작”이 꺼져 있어도 키오스크 모드가 페이지를 바꿉니다. 옵션은 사용자에게 잠깁니다. 출시 예정(1.73).",
       "t_tiles": "텍스트",
       "k_tilesorder": "관리 서버가 개요 상단에 표시할 타일과 순서(쉼표로 구분): <code>servers</code>, <code>dashboards</code>, <code>latest</code>, <code>events</code>, <code>maintenance</code>, <code>oncall</code>, <code>apm</code>, <code>tmobile</code>, <code>displays</code> – 예: <code>dashboards,events,maintenance</code>. 최대 6개(6개일 때는 아이콘만), 사용자가 바꿀 수 없습니다. <code>tile_*</code>보다 우선합니다. 0.71부터.",
       "t_tile": "true / false / 비움",
